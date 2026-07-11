@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surat untuk Sayang</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="floating-hearts"></div>
+
+  <section id="page-nama" class="page-section active">
+    <div class="page-wrapper">
+      <div class="vintage-card">
+        <span class="page-number">I / V</span>
+        <h1 class="script-title">Hai sayangnya akuuu</h1>
+        <p class="subtitle">ada sebuah surat kecil dari aku</p>
+        <div class="divider"><span>LOVE</span></div>
+        <p class="text-center mb-4 intro-text">
+          Sebelum kita mulai,<br>
+          isi dulu nama kamu sayanggg
+        </p>
+        <form id="nameForm" class="mt-4">
+          <div class="mb-4">
+            <label for="userName" class="form-label">namanya siapa yaa?</label>
+            <input type="text" class="form-control form-control-lg" id="userName"
+              placeholder="namanyaa siapaa yaa..." autocomplete="off" required>
+            <div class="invalid-feedback">Mohon isi namamu terlebih dahulu.</div>
+          </div>
+          <div class="text-center">
+            <button type="submit" class="btn btn-vintage btn-vintage-primary">lanjutt →</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="page-surat" class="page-section">
+    <div class="page-wrapper">
+      <div class="vintage-card letter-card">
+        <span class="page-number">II / V</span>
+        <h1 class="script-title">surat dari hati kecil aku sayangggg</h1>
+        <p class="subtitle">dari aku untuk <span class="name-highlight display-name">Sayang</span></p>
+        <div class="divider"><span>❦</span></div>
+
+        <div class="envelope-stage" id="envelopeStage">
+          <div class="envelope" id="envelope">
+            <div class="envelope-body"></div>
+            <div class="envelope-letter-preview">Untuk <span class="display-name">Sayang</span> ♥</div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-seal">♥</div>
+          </div>
+          <p class="open-letter-hint" id="openLetterHint">pencet amplopnyaa senggg</p>
+        </div>
+
+        <div class="letter-reveal" id="letterReveal">
+          <div class="letter-content">
+            <p>
+              <span class="name-highlight display-name">Sayang</span>,
+              kalau kamu baca surat ini, aku cuma mau bilang selamat Wisuda ya sayangkuu!!
+            </p>
+            <p>
+              hari ini aku ngeliat kamu sebagai pemenang, aku ngeliat kamu sebagai juara sengg.
+              aku tau perjalanan kamu sampai titik ini ga mudah, banyak kesulitan yang udah kamu lewatin,
+              ada banyak malam malam yang sangat melelahkan, banyak air mata yang jadi saksi perjalanan kamu sendiri,
+              dan pasti ada hambatan yang bikin kamu hampir nyerah.
+            </p>
+            <p>
+              aku ngeliat cara kamu terus jalanin semua ini,
+              cara kamu ngejalanin ini walaupun banyak tekanan dari orang-orang yang gatau perjuangan kamu gimana bikin aku kagum sama kamu.
+              gelar sekarang yang udah kamu dapat itu bukti kalau kamu itu orang yang tangguh.
+              terima kasih udah berjuang sejauh ini walau jalannya ga mulus. kamu bisa ngebuktiin kalau gaada yang bisa berhentiin langkah km.
+            </p>
+            <p>
+              aku minta maaf ya sayang, aku sering ngerasa gabisa ada di samping km buat nemenin ngelewatin semua kasulitan yang kamu lewatin,
+              aku juga gaada disaat kamu berhasil merayakan semua hal-hal yang seharusnya bisa kita rayain berdua,
+              aku juga sedih disaat km wisuda hubungan kita lagi kaya gini, harusnya aku bisa nemenin kamu kan sengggg, tapii gapapaaa, aku tetap senang dan bangga sama kamu sayanggg,
+              love u sayangku cintaku duniakuuuuuuu.
+            </p>
+            <p>
+              terima kasih udah terus berjuang ya sayang, sekali lagi selamat atas keberhasilan yang kamu raihh, love u sayangkuuuuu!!!!
+            </p>
+          </div>
+          <p class="letter-signature">with love,<br>raghiddd</p>
+          <div class="text-center mt-4">
+            <button type="button" class="btn btn-vintage btn-vintage-primary" data-go="page-foto">
+              liaattt potoo nyaa →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="page-foto" class="page-section">
+    <div class="page-wrapper">
+      <div class="vintage-card gallery-card">
+        <span class="page-number">III / V</span>
+        <h1 class="script-title">bukti perjuangan km</h1>
+        <p class="subtitle">aku sayang kamu nisa</p>
+        <div class="divider"><span>✿</span></div>
+        <p class="text-center mb-2 intro-text">
+          Setiap foto adalah potongan cerita —<br>
+          tawa, kehangatan, dan cinta yang tak terlupakan.
+        </p>
+        <div class="gallery-grid">
+          <div class="photo-frame" style="--rotate: -3deg;">
+            <img src="images/ujian.jpeg" alt="Kenangan 1" class="gallery-photo" data-full="images/ujian.jpeg" data-caption="ni pas kamu ujian tapi ga ngasih tau aku hehehe">
+            <p class="photo-caption">ni pas kamu ujian tapi ga ngasih tau aku hehehe</p>
+          </div>
+          <div class="photo-frame" style="--rotate: 2deg;">
+            <img src="images/pas ngurus sutar.jpeg" alt="Kenangan 2" class="gallery-photo" data-full="images/pas ngurus sutar.jpeg" data-caption="ini pas kamu ngurus2 surat ya senggg?">
+            <p class="photo-caption">ini pas kamu ngurus2 surat ya senggg?</p>
+          </div>
+          <div class="photo-frame" style="--rotate: -1deg;">
+            <img src="images/magang.jpeg" alt="Kenangan 3" class="gallery-photo" data-full="images/magang.jpeg" data-caption="ni pas kamu magang, cantik bgtttt">
+            <p class="photo-caption">ni pas kamu magang, cantik bgtttt</p>
+          </div>
+          <div class="photo-frame" style="--rotate: 3deg;">
+            <img src="images/berdua.jpeg" alt="Kenangan 4" class="gallery-photo" data-full="images/berdua.jpeg" data-caption="ni kita berduaaa, lucu bgt yaaa">
+            <p class="photo-caption">ni kita berduaaa, lucu bgt yaaa</p>
+          </div>
+          <div class="photo-frame" style="--rotate: -2deg;">
+            <img src="images/first.jpeg" alt="Kenangan 5" class="gallery-photo" data-full="images/first.jpeg" data-caption="udah lama juga loh sengg kita barengg">
+            <p class="photo-caption">udah lama juga loh sengg kita barengg</p>
+          </div>
+          <div class="photo-frame" style="--rotate: 1deg;">
+            <img src="images/cantiikkk.jpeg" alt="Kenangan 6" class="gallery-photo" data-full="images/cantiikkk.jpeg" data-caption="si cantik akuuuu">
+            <p class="photo-caption">si cantik akuuuu</p>
+          </div>
+        </div>
+        <div class="text-center mt-3">
+          <button type="button" class="btn btn-vintage btn-vintage-primary" data-go="page-playlist">
+            dengar playlist musik →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="page-playlist" class="page-section">
+    <div class="page-wrapper">
+      <div class="vintage-card playlist-card">
+        <span class="page-number">IV / V</span>
+        <h1 class="script-title">playlist buat kamu</h1>
+        <p class="subtitle">sedikit musik buat hari hari kamu</p>
+        <div class="divider"><span>♪</span></div>
+        <p class="text-center mb-3 intro-text">
+          Kalau suasana lagi berat, coba dengar playlist ini sambil istirahat sebentar.
+        </p>
+
+        <div class="music-player-card">
+          <div class="music-player-info">
+            <p class="music-label">sedang diputar</p>
+            <h3 id="nowPlayingTitle">Can't Help Falling in Love</h3>
+            <p id="nowPlayingArtist">Elvis Presley</p>
+          </div>
+          <audio id="musicPlayer" controls preload="none"></audio>
+        </div>
+
+        <div class="playlist-list">
+          <div class="playlist-item playlist-track is-playing" data-title="Can't Help Falling in Love" data-artist="Elvis Presley" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" role="button" tabindex="0">
+            <div class="playlist-number">01</div>
+            <div>
+              <h3>Can't Help Falling in Love</h3>
+              <p>Elvis Presley</p>
+            </div>
+            <span class="playlist-icon">♫</span>
+          </div>
+          <div class="playlist-item playlist-track" data-title="Lover" data-artist="Taylor Swift" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" role="button" tabindex="0">
+            <div class="playlist-number">02</div>
+            <div>
+              <h3>Lover</h3>
+              <p>Taylor Swift</p>
+            </div>
+            <span class="playlist-icon">♡</span>
+          </div>
+          <div class="playlist-item playlist-track" data-title="Sunday Morning" data-artist="Maroon 5" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" role="button" tabindex="0">
+            <div class="playlist-number">03</div>
+            <div>
+              <h3>Sunday Morning</h3>
+              <p>Maroon 5</p>
+            </div>
+            <span class="playlist-icon">✿</span>
+          </div>
+          <div class="playlist-item playlist-track" data-title="Better Together" data-artist="Jack Johnson" data-src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" role="button" tabindex="0">
+            <div class="playlist-number">04</div>
+            <div>
+              <h3>Better Together</h3>
+              <p>Jack Johnson</p>
+            </div>
+            <span class="playlist-icon">♥</span>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <button type="button" class="btn btn-vintage btn-vintage-primary" data-go="page-penutup">
+            baca kata penutup →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="page-penutup" class="page-section">
+    <div class="page-wrapper">
+      <div class="vintage-card closing-card">
+        <span class="page-number">V / V</span>
+        <h1 class="script-title">terima kasih sudah membaca</h1>
+        <p class="subtitle">buat kamu yang selalu berarti</p>
+        <div class="divider"><span>♡</span></div>
+        <div class="closing-content">
+          <p>Kalau hari-harimu terasa berat, ingatlah bahwa kamu tidak sendirian.</p>
+          <p>Semoga sedikit surat, foto, dan musik ini bisa jadi pengingat bahwa ada hati yang selalu menjaga dan menyayangimu.</p>
+          <p>Jangan lupa untuk tetap baik pada dirimu sendiri, ya sayang.</p>
+          <p class="closing-signature">with love,<br>raghiddd</p>
+        </div>
+        <div class="text-center mt-4">
+          <button type="button" class="btn btn-vintage btn-vintage-primary" data-go="page-nama">
+            buka dari awal →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="photo-modal" id="photoModal" aria-hidden="true">
+    <div class="photo-modal-backdrop" data-close-photo-modal></div>
+    <div class="photo-modal-content" role="dialog" aria-modal="true" aria-label="Foto diperbesar">
+      <button type="button" class="photo-modal-close" aria-label="Tutup foto" data-close-photo-modal>×</button>
+      <div class="photo-modal-body">
+        <img id="photoModalImage" src="" alt="Foto diperbesar">
+        <p id="photoModalCaption" class="photo-modal-caption"></p>
+      </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
